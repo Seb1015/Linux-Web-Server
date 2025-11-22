@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Linux Web Server Deployment</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Linux Web Server Deployment</h1>
+    <p>Served by Nginx on a Linux server.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Overview</h2>
+      <p>
+        This static site is hosted on a Linux server using Nginx.
+        Dynamic API requests are proxied to a Flask application at <code>/api</code>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Health Check</h2>
+      <p>
+        Try the API endpoint:
+        <a href="/api/health" target="_blank">/api/health</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Deployed and configured by Sebastian.</p>
+  </footer>
+</body>
+</html>
